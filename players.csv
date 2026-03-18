@@ -1,0 +1,160 @@
+player_name,team,batting_avg,strike_rate,wickets,economy
+Rohit Sharma,Mumbai Indians,31,130,0,0
+Ishan Kishan,Mumbai Indians,29,135,0,0
+Suryakumar Yadav,Mumbai Indians,34,145,0,0
+Tilak Varma,Mumbai Indians,30,138,0,0
+Hardik Pandya,Mumbai Indians,28,140,60,7.8
+Tim David,Mumbai Indians,27,160,0,0
+Nehal Wadhera,Mumbai Indians,26,135,0,0
+Jasprit Bumrah,Mumbai Indians,8,90,165,6.5
+Piyush Chawla,Mumbai Indians,10,95,170,7.3
+Gerald Coetzee,Mumbai Indians,12,120,70,8.0
+Luke Wood,Mumbai Indians,11,115,65,8.2
+Akash Madhwal,Mumbai Indians,9,90,50,7.9
+Romario Shepherd,Mumbai Indians,18,145,45,8.5
+Nuwan Thushara,Mumbai Indians,7,85,30,7.5
+Arjun Tendulkar,Mumbai Indians,10,110,15,8.7
+
+MS Dhoni,Chennai Super Kings,39,138,0,0
+Ruturaj Gaikwad,Chennai Super Kings,37,140,0,0
+Devon Conway,Chennai Super Kings,36,139,0,0
+Shivam Dube,Chennai Super Kings,30,155,10,8.4
+Ajinkya Rahane,Chennai Super Kings,32,128,0,0
+Ravindra Jadeja,Chennai Super Kings,26,130,160,7.3
+Moeen Ali,Chennai Super Kings,28,142,80,7.7
+Mitchell Santner,Chennai Super Kings,18,125,90,7.4
+Deepak Chahar,Chennai Super Kings,10,90,80,7.8
+Matheesha Pathirana,Chennai Super Kings,6,85,75,7.2
+Tushar Deshpande,Chennai Super Kings,7,88,70,8.0
+Maheesh Theekshana,Chennai Super Kings,9,95,65,7.1
+Sameer Rizvi,Chennai Super Kings,25,140,0,0
+Rajvardhan Hangargekar,Chennai Super Kings,15,135,30,8.5
+Daryl Mitchell,Chennai Super Kings,33,138,40,8.2
+
+Virat Kohli,Royal Challengers Bangalore,38,136,0,0
+Faf du Plessis,Royal Challengers Bangalore,36,139,0,0
+Glenn Maxwell,Royal Challengers Bangalore,27,150,40,7.6
+Rajat Patidar,Royal Challengers Bangalore,30,142,0,0
+Dinesh Karthik,Royal Challengers Bangalore,26,145,0,0
+Mahipal Lomror,Royal Challengers Bangalore,25,140,10,8.5
+Anuj Rawat,Royal Challengers Bangalore,24,132,0,0
+Cameron Green,Royal Challengers Bangalore,32,145,50,8.1
+Mohammed Siraj,Royal Challengers Bangalore,6,80,95,7.8
+Yash Dayal,Royal Challengers Bangalore,8,85,40,8.0
+Karn Sharma,Royal Challengers Bangalore,12,120,80,7.6
+Lockie Ferguson,Royal Challengers Bangalore,10,115,90,8.3
+Reece Topley,Royal Challengers Bangalore,9,100,60,7.9
+Mayank Dagar,Royal Challengers Bangalore,15,130,45,7.4
+Will Jacks,Royal Challengers Bangalore,34,150,25,8.6
+
+Shubman Gill,Gujarat Titans,36,134,0,0
+Sai Sudharsan,Gujarat Titans,32,136,0,0
+David Miller,Gujarat Titans,33,142,0,0
+Rahul Tewatia,Gujarat Titans,28,145,40,7.9
+Vijay Shankar,Gujarat Titans,30,138,25,8.2
+Wriddhiman Saha,Gujarat Titans,29,128,0,0
+Rashid Khan,Gujarat Titans,15,120,175,6.3
+Mohit Sharma,Gujarat Titans,12,105,110,7.5
+Noor Ahmad,Gujarat Titans,11,95,70,7.2
+Umesh Yadav,Gujarat Titans,10,90,135,8.1
+Spencer Johnson,Gujarat Titans,8,85,60,8.0
+Joshua Little,Gujarat Titans,9,92,75,8.2
+Abhinav Manohar,Gujarat Titans,27,145,0,0
+Shahrukh Khan,Gujarat Titans,26,150,0,0
+Kane Williamson,Gujarat Titans,38,132,0,0
+
+KL Rahul,Lucknow Super Giants,40,135,0,0
+Quinton de Kock,Lucknow Super Giants,33,137,0,0
+Marcus Stoinis,Lucknow Super Giants,28,142,50,8.0
+Nicholas Pooran,Lucknow Super Giants,31,150,0,0
+Ayush Badoni,Lucknow Super Giants,29,138,0,0
+Deepak Hooda,Lucknow Super Giants,30,140,20,8.4
+Krunal Pandya,Lucknow Super Giants,26,132,85,7.4
+Ravi Bishnoi,Lucknow Super Giants,12,105,95,7.3
+Mark Wood,Lucknow Super Giants,8,90,85,8.2
+Mohsin Khan,Lucknow Super Giants,7,85,70,7.8
+Yash Thakur,Lucknow Super Giants,6,80,50,8.0
+Kyle Mayers,Lucknow Super Giants,32,145,30,8.5
+Amit Mishra,Lucknow Super Giants,14,120,170,7.6
+Devdutt Padikkal,Lucknow Super Giants,31,135,0,0
+Shivam Mavi,Lucknow Super Giants,9,95,60,8.4
+
+David Warner,Delhi Capitals,35,139,0,0
+Prithvi Shaw,Delhi Capitals,30,142,0,0
+Rishabh Pant,Delhi Capitals,34,145,0,0
+Mitchell Marsh,Delhi Capitals,32,140,45,8.1
+Axar Patel,Delhi Capitals,24,138,115,7.4
+Tristan Stubbs,Delhi Capitals,28,150,0,0
+Abishek Porel,Delhi Capitals,26,135,0,0
+Kuldeep Yadav,Delhi Capitals,15,120,140,7.2
+Anrich Nortje,Delhi Capitals,10,105,110,8.3
+Khaleel Ahmed,Delhi Capitals,8,90,80,8.1
+Mukesh Kumar,Delhi Capitals,7,85,70,8.2
+Ishant Sharma,Delhi Capitals,6,80,150,8.0
+Lalit Yadav,Delhi Capitals,22,135,35,8.4
+Sumit Kumar,Delhi Capitals,18,130,20,8.6
+Harry Brook,Delhi Capitals,34,148,0,0
+
+Sanju Samson,Rajasthan Royals,33,142,0,0
+Jos Buttler,Rajasthan Royals,38,150,0,0
+Yashasvi Jaiswal,Rajasthan Royals,34,145,0,0
+Riyan Parag,Rajasthan Royals,29,140,15,8.2
+Shimron Hetmyer,Rajasthan Royals,31,155,0,0
+Dhruv Jurel,Rajasthan Royals,28,138,0,0
+Ravichandran Ashwin,Rajasthan Royals,18,120,175,7.2
+Yuzvendra Chahal,Rajasthan Royals,12,110,200,7.5
+Trent Boult,Rajasthan Royals,10,95,185,7.8
+Sandeep Sharma,Rajasthan Royals,9,90,120,7.9
+Avesh Khan,Rajasthan Royals,8,85,130,8.2
+Nandre Burger,Rajasthan Royals,7,88,60,8.4
+Kuldeep Sen,Rajasthan Royals,6,80,70,8.3
+Donovan Ferreira,Rajasthan Royals,27,148,10,8.6
+Tom Kohler Cadmore,Rajasthan Royals,30,150,0,0
+
+Shreyas Iyer,Kolkata Knight Riders,32,138,0,0
+Nitish Rana,Kolkata Knight Riders,30,140,15,8.3
+Rinku Singh,Kolkata Knight Riders,31,150,0,0
+Andre Russell,Kolkata Knight Riders,29,165,110,8.4
+Sunil Narine,Kolkata Knight Riders,20,150,180,6.9
+Phil Salt,Kolkata Knight Riders,30,148,0,0
+Rahmanullah Gurbaz,Kolkata Knight Riders,29,145,0,0
+Venkatesh Iyer,Kolkata Knight Riders,32,142,25,8.5
+Mitchell Starc,Kolkata Knight Riders,12,110,200,7.6
+Varun Chakravarthy,Kolkata Knight Riders,10,100,140,7.3
+Harshit Rana,Kolkata Knight Riders,8,90,60,8.1
+Suyash Sharma,Kolkata Knight Riders,7,85,50,7.8
+Chetan Sakariya,Kolkata Knight Riders,9,95,70,8.0
+Anukul Roy,Kolkata Knight Riders,18,130,40,7.7
+Sherfane Rutherford,Kolkata Knight Riders,28,150,5,8.9
+
+Shikhar Dhawan,Punjab Kings,34,135,0,0
+Jonny Bairstow,Punjab Kings,35,145,0,0
+Liam Livingstone,Punjab Kings,32,155,45,8.3
+Jitesh Sharma,Punjab Kings,29,150,0,0
+Sam Curran,Punjab Kings,28,140,90,8.1
+Sikandar Raza,Punjab Kings,31,142,65,7.8
+Shahrukh Khan,Punjab Kings,27,148,0,0
+Harpreet Brar,Punjab Kings,20,130,60,7.5
+Arshdeep Singh,Punjab Kings,9,90,130,8.0
+Kagiso Rabada,Punjab Kings,11,100,200,7.7
+Rahul Chahar,Punjab Kings,12,110,120,7.6
+Nathan Ellis,Punjab Kings,8,85,75,8.2
+Harshal Patel,Punjab Kings,10,95,150,8.4
+Rishi Dhawan,Punjab Kings,18,135,40,8.3
+Prabhsimran Singh,Punjab Kings,28,145,0,0
+
+Pat Cummins,Sunrisers Hyderabad,20,140,150,7.9
+Travis Head,Sunrisers Hyderabad,34,150,0,0
+Aiden Markram,Sunrisers Hyderabad,33,138,20,7.8
+Heinrich Klaasen,Sunrisers Hyderabad,35,155,0,0
+Abhishek Sharma,Sunrisers Hyderabad,30,148,25,8.4
+Rahul Tripathi,Sunrisers Hyderabad,31,140,0,0
+Washington Sundar,Sunrisers Hyderabad,25,135,90,7.3
+Bhuvneshwar Kumar,Sunrisers Hyderabad,10,95,180,7.6
+T Natarajan,Sunrisers Hyderabad,8,90,140,7.8
+Umran Malik,Sunrisers Hyderabad,7,88,80,8.5
+Marco Jansen,Sunrisers Hyderabad,18,140,75,8.0
+Mayank Agarwal,Sunrisers Hyderabad,33,135,0,0
+Glenn Phillips,Sunrisers Hyderabad,32,150,5,8.7
+Anmolpreet Singh,Sunrisers Hyderabad,27,138,0,0
+Abdul Samad,Sunrisers Hyderabad,26,150,15,8.8
